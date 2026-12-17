@@ -1,0 +1,6 @@
+{
+  "name": "QR Studio — Gerador de QR Code Personalizável",
+  "description": "Gerador de QR Code completo em página única com personalização de tamanho, margens, cores, gradientes, formas, logotipo e exportação em PNG e SVG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
